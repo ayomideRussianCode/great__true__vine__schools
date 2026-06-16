@@ -67,7 +67,7 @@ export default function About() {
             A School Built on Faith, Excellence &amp; Love
           </h2>
           <p className="text-gray-600 leading-relaxed mb-4">
-            Great True Vine Primary School was founded on the conviction that every
+            Great True Vine Primary School is founded on the conviction that every
             child deserves a quality education rooted in strong values. We
             combine a rigorous national curriculum with character-building
             activities that prepare our pupils not just for the next class,

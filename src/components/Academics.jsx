@@ -46,7 +46,7 @@ export default function Academics() {
             What We Offer
           </div>
           <h2 className="font-display text-3xl md:text-4xl text-blue-800 leading-tight max-w-lg mx-auto mb-3">
-            A Complete Primary School Education
+            A Complete Primary-Secondary School Education
           </h2>
           <p className="text-gray-500 max-w-lg mx-auto leading-relaxed">
             Our curriculum is structured to develop the whole child —

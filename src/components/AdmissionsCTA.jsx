@@ -3,7 +3,7 @@ export default function AdmissionsCTA() {
     <section id="admissions" className="py-20 px-6 bg-gradient-to-br from-wine-500 to-wine-700 text-white">
       <div className="max-w-2xl mx-auto text-center">
         <div className="text-xs font-semibold uppercase tracking-widest text-white/65 mb-3.5">
-          Join the True Vine Family
+          Join the Great True Vine Family
         </div>
         <h2 className="font-display text-3xl md:text-4xl mb-4 leading-tight">
           Admissions Open for 2026/2027
