@@ -17,8 +17,8 @@ export default function Navbar() {
     <>
       {/* Top info bar */}
       <div className="bg-wine-500 text-white text-xs px-6 py-1.5 flex flex-wrap items-center justify-between gap-2">
-        <span>📞 +234 800 000 0000 &nbsp;|&nbsp; ✉ info@truevine.edu.ng</span>
-        <span>Mon – Fri: 7:30am – 3:30pm</span>
+        <span>📞 +234 800 000 0000 &nbsp;|&nbsp; ✉ info@greattruevine.edu.ng</span>
+        <span>Mon – Fri: 7:00am – 5:00pm</span>
       </div>
 
       {/* Main nav */}

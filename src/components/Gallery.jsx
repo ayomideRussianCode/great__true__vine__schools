@@ -8,18 +8,25 @@ export default function Gallery() {
           <div className="text-xs font-semibold uppercase tracking-widest text-wine-500 mb-2.5">
             School Life
           </div>
-          <h2 className="font-display text-3xl md:text-4xl text-blue-800">Gallery</h2>
+          <h2 className="font-display text-3xl md:text-4xl text-blue-800">
+            Gallery
+          </h2>
           <p className="text-gray-500 mt-2.5">
-            A glimpse into life at True Vine — replace the placeholders with your actual photos.
+            A glimpse into life at True Vine — replace the placeholders with
+            your actual photos.
           </p>
         </div>
 
         {/* Each ImagePlaceholder below maps to /public/images/gallery-1.jpg, gallery-2.jpg, etc. */}
         <div className="grid grid-cols-3 grid-rows-2 gap-3 h-[420px]">
-          <ImagePlaceholder label="Photo 1" hint="Portrait layout" className="row-span-2 h-full" />
+          <ImagePlaceholder label="Photo 1" className="row-span-2 h-full" />
+          {/* hint="Portrait layout" */}
           <ImagePlaceholder label="Photo 2" className="h-full" />
           <ImagePlaceholder label="Photo 3" className="h-full" />
-          <ImagePlaceholder label="Photo 4 — Wide landscape shot" className="col-span-2 h-full" />
+          <ImagePlaceholder
+            label="Photo 4 — Wide landscape shot"
+            className="col-span-2 h-full"
+          />
         </div>
 
         <div className="text-center mt-7">
@@ -32,5 +39,5 @@ export default function Gallery() {
         </div>
       </div>
     </section>
-  )
+  );
 }

@@ -15,7 +15,7 @@ export default function Logo({ light = false }) {
       </div>
       <div>
         <div className={`font-display font-bold text-lg leading-tight ${light ? 'text-white' : 'text-blue-800'}`}>
-          True Vine
+          Great True Vine
         </div>
         <div className={`text-[11px] uppercase tracking-wider ${light ? 'text-white/70' : 'text-blue-400'}`}>
           Primary School

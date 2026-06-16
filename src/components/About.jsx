@@ -35,7 +35,7 @@ const features = [
   },
   {
     title: 'Dedicated Staff',
-    desc: '40+ qualified teachers',
+    desc: 'Qualified teachers',
     bg: 'bg-wine-50',
     stroke: '#6B1A2A',
     icon: (
@@ -67,7 +67,7 @@ export default function About() {
             A School Built on Faith, Excellence &amp; Love
           </h2>
           <p className="text-gray-600 leading-relaxed mb-4">
-            True Vine Primary School was founded on the conviction that every
+            Great True Vine Primary School was founded on the conviction that every
             child deserves a quality education rooted in strong values. We
             combine a rigorous national curriculum with character-building
             activities that prepare our pupils not just for the next class,

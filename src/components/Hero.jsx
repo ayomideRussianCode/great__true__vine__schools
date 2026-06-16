@@ -2,7 +2,7 @@ import ImagePlaceholder from './ImagePlaceholder.jsx'
 
 const stats = [
   { value: '800+', label: 'Enrolled Students' },
-  { value: '40+', label: 'Dedicated Teachers' },
+  { value: '100%', label: 'Dedicated Teachers' },
   { value: '98%', label: 'Pass Rate' },
   { value: '15+', label: 'Awards Won' },
 ]
@@ -24,7 +24,7 @@ export default function Hero() {
             <span className="text-wine-200">Shaping Leaders</span>
           </h1>
           <p className="text-white/80 text-lg leading-relaxed mb-9 max-w-md">
-            At True Vine Primary School, every child is a seed of greatness. We
+            At Great True Vine Primary School, every child is a seed of greatness. We
             provide a nurturing, Christ-centred environment where academic
             excellence and strong values take root and flourish.
           </p>
@@ -48,7 +48,7 @@ export default function Hero() {
           {/* Replace this placeholder with /public/images/hero.jpg */}
           <ImagePlaceholder
             label="Hero Image Goes Here"
-            hint="Recommended: 800 × 600px"
+            // hint="Recommended: 800 × 600px"
             className="h-[380px] w-full bg-white/10 border-white/30 text-white/70"
           />
           <div className="absolute -bottom-5 -right-3 bg-wine-500 text-white rounded-xl px-5 py-3.5 text-center shadow-xl">

@@ -18,7 +18,7 @@ export default function Footer() {
                 LOGO
               </div>
               <div>
-                <div className="font-display text-white font-bold text-base">True Vine Primary School</div>
+                <div className="font-display text-white font-bold text-base">Great True Vine Primary School</div>
                 <div className="text-[11px] text-white/50 tracking-wide">Nurturing Futures Since 2005</div>
               </div>
             </div>
@@ -43,7 +43,7 @@ export default function Footer() {
             <div className="font-bold text-white text-sm mb-5 tracking-wide uppercase">School Hours</div>
             <div className="flex flex-col gap-2 text-sm text-white/65">
               <div>Mon – Fri</div>
-              <div className="text-white font-semibold">7:30 AM – 3:30 PM</div>
+              <div className="text-white font-semibold">7:00 AM – 5:00 PM</div>
               <div className="mt-2">Saturday</div>
               <div className="text-white font-semibold">Closed</div>
               <div className="mt-2">Sunday</div>
@@ -72,7 +72,7 @@ export default function Footer() {
 
         <div className="border-t border-white/10 pt-6 flex flex-wrap items-center justify-between gap-3">
           <div className="text-[13px] text-white/45">
-            © {new Date().getFullYear()} True Vine Primary School. All rights reserved.
+            © {new Date().getFullYear()} Great True Vine Primary School. All rights reserved.
           </div>
           <div className="flex gap-5">
             <a href="#" className="text-[13px] text-white/45 hover:text-white/70">Privacy Policy</a>

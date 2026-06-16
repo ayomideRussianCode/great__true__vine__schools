@@ -1,7 +1,7 @@
 const testimonials = [
   {
     quote:
-      'True Vine has transformed my daughter. In two years, she went from being shy and reserved to leading her class debate team. The teachers truly care.',
+      'Great True Vine has transformed my daughter. In two years, she went from being shy and reserved to leading her class debate team. The teachers truly care.',
     name: 'Mrs. Aisha Okafor',
     role: 'Parent – Primary 4',
     initials: 'AO',
@@ -17,7 +17,7 @@ const testimonials = [
   },
   {
     quote:
-      'From the cleanliness of the school to the warmth of every staff member — it is clear that True Vine genuinely puts children first. Highly recommended!',
+      'From the cleanliness of the school to the warmth of every staff member — it is clear that Great True Vine genuinely puts children first. Highly recommended!',
     name: 'Mrs. Ngozi Balogun',
     role: 'Parent – Primary 6',
     initials: 'NB',

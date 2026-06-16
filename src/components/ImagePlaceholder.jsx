@@ -11,7 +11,7 @@ export default function ImagePlaceholder({ label = 'Image', hint, className = ''
         <polyline points="21 15 16 10 5 21" />
       </svg>
       <span className="text-xs font-medium text-blue-500">{label}</span>
-      {hint && <span className="text-[11px] text-blue-400/70">{hint}</span>}
+      {/* {hint && <span className="text-[11px] text-blue-400/70">{hint}</span>} */}
     </div>
   )
 }
