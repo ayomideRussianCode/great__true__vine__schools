@@ -12,8 +12,8 @@ export default function Gallery() {
             Gallery
           </h2>
           <p className="text-gray-500 mt-2.5">
-            A glimpse into life at True Vine — replace the placeholders with
-            your actual photos.
+            A glimpse into life at Great True Vine — replace the placeholders with
+             actual photos.
           </p>
         </div>
 

@@ -19,7 +19,7 @@ const testimonials = [
     quote:
       'From the cleanliness of the school to the warmth of every staff member — it is clear that Great True Vine genuinely puts children first. Highly recommended!',
     name: 'Mrs. Ngozi Balogun',
-    role: 'Parent – Primary 6',
+    role: 'Parent – Primary 5',
     initials: 'NB',
     avatarBg: 'bg-blue-500',
   },

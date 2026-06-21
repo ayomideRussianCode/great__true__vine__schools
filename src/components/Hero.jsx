@@ -47,7 +47,7 @@ export default function Hero() {
         <div className="relative">
           {/* Replace this placeholder with /public/images/hero.jpg */}
           <ImagePlaceholder
-            label="Hero Image Goes Here"
+            label="Hero Image"
             // hint="Recommended: 800 × 600px"
             className="h-[380px] w-full bg-white/10 border-white/30 text-white/70"
           />

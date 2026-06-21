@@ -13,13 +13,20 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_1fr] gap-12 mb-12">
           <div>
             <div className="flex items-center gap-3 mb-5">
-              {/* Replace with /public/images/logo.png once available */}
-              <div className="w-11 h-11 rounded-full bg-white/10 border border-white/30 flex items-center justify-center text-[9px] text-white/60 text-center">
-                LOGO
+              <div>
+                <img
+                  src="/images/great-true-vine.png"
+                  alt="Great True Vine Primary School logo"
+                  className="w-12 h-12 object-contain"
+                />{" "}
               </div>
               <div>
-                <div className="font-display text-white font-bold text-base">Great True Vine Primary School</div>
-                <div className="text-[11px] text-white/50 tracking-wide">Nurturing Futures Since 2005</div>
+                <div className="font-display text-white font-bold text-base">
+                  Great True Vine Primary School
+                </div>
+                <div className="text-[11px] text-white/50 tracking-wide">
+                  Nurturing Futures Since 2005
+                </div>
               </div>
             </div>
             <p className="text-sm leading-relaxed text-white/60 max-w-[260px]">
@@ -29,10 +36,16 @@ export default function Footer() {
           </div>
 
           <div>
-            <div className="font-bold text-white text-sm mb-5 tracking-wide uppercase">Quick Links</div>
+            <div className="font-bold text-white text-sm mb-5 tracking-wide uppercase">
+              Quick Links
+            </div>
             <div className="flex flex-col gap-2.5">
               {quickLinks.map((l) => (
-                <a key={l.label} href={l.href} className="text-white/65 text-sm hover:text-white transition-colors">
+                <a
+                  key={l.label}
+                  href={l.href}
+                  className="text-white/65 text-sm hover:text-white transition-colors"
+                >
                   {l.label}
                 </a>
               ))}
@@ -40,7 +53,9 @@ export default function Footer() {
           </div>
 
           <div>
-            <div className="font-bold text-white text-sm mb-5 tracking-wide uppercase">School Hours</div>
+            <div className="font-bold text-white text-sm mb-5 tracking-wide uppercase">
+              School Hours
+            </div>
             <div className="flex flex-col gap-2 text-sm text-white/65">
               <div>Mon – Fri</div>
               <div className="text-white font-semibold">7:00 AM – 5:00 PM</div>
@@ -52,9 +67,11 @@ export default function Footer() {
           </div>
 
           <div>
-            <div className="font-bold text-white text-sm mb-5 tracking-wide uppercase">Follow Us</div>
+            <div className="font-bold text-white text-sm mb-5 tracking-wide uppercase">
+              Follow Us
+            </div>
             <div className="flex gap-3 mb-5">
-              {['f', 'in', 'IG'].map((s) => (
+              {["f", "in", "IG"].map((s) => (
                 <a
                   key={s}
                   href="#"
@@ -65,21 +82,32 @@ export default function Footer() {
               ))}
             </div>
             <p className="text-[13px] text-white/55 leading-relaxed">
-              Stay connected for news, events, and updates from True Vine.
+              Stay connected for news, events, and updates from Great True Vine.
             </p>
           </div>
         </div>
 
         <div className="border-t border-white/10 pt-6 flex flex-wrap items-center justify-between gap-3">
           <div className="text-[13px] text-white/45">
-            © {new Date().getFullYear()} Great True Vine Primary School. All rights reserved.
+            © {new Date().getFullYear()} Great True Vine Primary School. All
+            rights reserved.
           </div>
           <div className="flex gap-5">
-            <a href="#" className="text-[13px] text-white/45 hover:text-white/70">Privacy Policy</a>
-            <a href="#" className="text-[13px] text-white/45 hover:text-white/70">Terms of Use</a>
+            <a
+              href="#"
+              className="text-[13px] text-white/45 hover:text-white/70"
+            >
+              Privacy Policy
+            </a>
+            <a
+              href="#"
+              className="text-[13px] text-white/45 hover:text-white/70"
+            >
+              Terms of Use
+            </a>
           </div>
         </div>
       </div>
     </footer>
-  )
+  );
 }

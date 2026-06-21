@@ -12,7 +12,7 @@ const news = [
     tag: 'News',
     tagColor: 'bg-blue-500',
     date: 'June 5, 2026',
-    title: 'True Vine Wins State Spelling Bee Championship',
+    title: 'Great True Vine Wins State Spelling Bee Championship',
     desc: "Our Primary 5 pupil, Chiamaka Osei, clinched first place at this year's state-level competition, bringing home the gold.",
   },
   {
