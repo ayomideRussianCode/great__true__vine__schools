@@ -2,7 +2,7 @@ export default function Logo({ light = false }) {
   return (
     <div className="flex items-center gap-3">
       <div>
-        <img src="/images/great-true-vine.png" alt="True Vine Primary School logo" className="w-12 h-12 object-contain" />
+        <img src="/images/great-true-vine.png" alt="Great True Vine Schools logo" className="w-12 h-12 object-contain" />
       </div>
       <div>
         <div
